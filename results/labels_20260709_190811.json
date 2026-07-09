@@ -1,0 +1,187 @@
+{
+  "bucket": "image-rekognition-az",
+  "region": "us-east-1",
+  "analyzed_at": "2026-07-09T19:08:08.034289+00:00",
+  "settings": {
+    "max_labels": 10,
+    "min_confidence": 70.0
+  },
+  "images": {
+    "images/city-street.jpg": [
+      {
+        "label": "City",
+        "confidence": 100.0,
+        "parents": []
+      },
+      {
+        "label": "Metropolis",
+        "confidence": 100.0,
+        "parents": [
+          "City",
+          "Urban"
+        ]
+      },
+      {
+        "label": "Urban",
+        "confidence": 100.0,
+        "parents": []
+      },
+      {
+        "label": "Road",
+        "confidence": 99.89,
+        "parents": []
+      },
+      {
+        "label": "Street",
+        "confidence": 99.38,
+        "parents": [
+          "City",
+          "Road",
+          "Urban"
+        ]
+      },
+      {
+        "label": "Intersection",
+        "confidence": 98.4,
+        "parents": [
+          "Road"
+        ]
+      },
+      {
+        "label": "Person",
+        "confidence": 96.51,
+        "parents": []
+      },
+      {
+        "label": "Building",
+        "confidence": 92.46,
+        "parents": [
+          "Architecture"
+        ]
+      },
+      {
+        "label": "Car",
+        "confidence": 85.65,
+        "parents": [
+          "Transportation",
+          "Vehicle"
+        ]
+      },
+      {
+        "label": "Advertisement",
+        "confidence": 83.85,
+        "parents": []
+      }
+    ],
+    "images/dog.jpg": [
+      {
+        "label": "Animal",
+        "confidence": 99.99,
+        "parents": []
+      },
+      {
+        "label": "Canine",
+        "confidence": 99.99,
+        "parents": [
+          "Animal",
+          "Mammal"
+        ]
+      },
+      {
+        "label": "Dog",
+        "confidence": 99.99,
+        "parents": [
+          "Animal",
+          "Canine",
+          "Mammal",
+          "Pet"
+        ]
+      },
+      {
+        "label": "Labrador Retriever",
+        "confidence": 99.99,
+        "parents": [
+          "Animal",
+          "Canine",
+          "Dog",
+          "Mammal",
+          "Pet"
+        ]
+      },
+      {
+        "label": "Mammal",
+        "confidence": 99.99,
+        "parents": [
+          "Animal"
+        ]
+      },
+      {
+        "label": "Pet",
+        "confidence": 99.99,
+        "parents": [
+          "Animal"
+        ]
+      }
+    ],
+    "images/fruits.jpg": [
+      {
+        "label": "Citrus Fruit",
+        "confidence": 100.0,
+        "parents": [
+          "Food",
+          "Fruit",
+          "Plant",
+          "Produce"
+        ]
+      },
+      {
+        "label": "Food",
+        "confidence": 100.0,
+        "parents": []
+      },
+      {
+        "label": "Fruit",
+        "confidence": 100.0,
+        "parents": [
+          "Food",
+          "Plant",
+          "Produce"
+        ]
+      },
+      {
+        "label": "Plant",
+        "confidence": 100.0,
+        "parents": []
+      },
+      {
+        "label": "Produce",
+        "confidence": 100.0,
+        "parents": [
+          "Food"
+        ]
+      },
+      {
+        "label": "Grapefruit",
+        "confidence": 99.98,
+        "parents": [
+          "Citrus Fruit",
+          "Food",
+          "Fruit",
+          "Plant",
+          "Produce"
+        ]
+      },
+      {
+        "label": "Orange",
+        "confidence": 99.21,
+        "parents": [
+          "Citrus Fruit",
+          "Food",
+          "Fruit",
+          "Plant",
+          "Produce"
+        ]
+      }
+    ]
+  }
+}

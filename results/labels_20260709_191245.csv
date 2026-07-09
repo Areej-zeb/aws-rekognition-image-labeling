@@ -1,0 +1,24 @@
+image_key,label,confidence,parents
+images/city-street.jpg,City,100.0,
+images/city-street.jpg,Metropolis,100.0,City|Urban
+images/city-street.jpg,Urban,100.0,
+images/city-street.jpg,Road,99.89,
+images/city-street.jpg,Street,99.38,City|Road|Urban
+images/city-street.jpg,Intersection,98.4,Road
+images/city-street.jpg,Person,96.51,
+images/city-street.jpg,Building,92.46,Architecture
+images/city-street.jpg,Car,85.65,Transportation|Vehicle
+images/city-street.jpg,Advertisement,83.85,
+images/dog.jpg,Animal,99.99,
+images/dog.jpg,Canine,99.99,Animal|Mammal
+images/dog.jpg,Dog,99.99,Animal|Canine|Mammal|Pet
+images/dog.jpg,Labrador Retriever,99.99,Animal|Canine|Dog|Mammal|Pet
+images/dog.jpg,Mammal,99.99,Animal
+images/dog.jpg,Pet,99.99,Animal
+images/fruits.jpg,Citrus Fruit,100.0,Food|Fruit|Plant|Produce
+images/fruits.jpg,Food,100.0,
+images/fruits.jpg,Fruit,100.0,Food|Plant|Produce
+images/fruits.jpg,Plant,100.0,
+images/fruits.jpg,Produce,100.0,Food
+images/fruits.jpg,Grapefruit,99.98,Citrus Fruit|Food|Fruit|Plant|Produce
+images/fruits.jpg,Orange,99.21,Citrus Fruit|Food|Fruit|Plant|Produce
